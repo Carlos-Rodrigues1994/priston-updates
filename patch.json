@@ -1,10 +1,10 @@
 {
     "version":  "v1.0.32",
     "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.32:\n- Launcher atualizado para consultar o status do servidor (ONLINE / MANUTENCAO / OFFLINE) em tempo real diretamente no servidor, sem atraso de cache!\n\nBom jogo a todos!",
-    "server_status":  "auto",
+    "server_status":  "manutencao",
     "server_ip":  "54.233.10.144",
     "server_port":  3390,
-    "server_message":  "",
+    "server_message":  "Servidor em manutencao. Voltamos em breve!",
     "files":  [
                   {
                       "name":  "Mix.ini",
