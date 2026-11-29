@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.30",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.30:\n- Removida a janela antiga de teleporte que ainda abria por cima do novo Core Magico + ajuste visual no titulo.\n\nBom jogo a todos!",
+    "version":  "v1.0.31",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.31:\n- Removidas as setas \u003c \u003e antigas do Core Azul que ficavam desenhadas na tela.\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "54.233.10.144",
     "server_port":  3390,
@@ -15,7 +15,7 @@
                   {
                       "name":  "Game.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-                      "md5":  "43d8e20d198557d8fbe930b898a2bb6a",
+                      "md5":  "cdbde2c82ec9db98574f6321cff0083e",
                       "size":  11032576
                   },
                   {
