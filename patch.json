@@ -1,10 +1,10 @@
 {
     "version":  "v1.0.31",
     "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.31:\n- Removidas as setas \u003c \u003e antigas do Core Azul que ficavam desenhadas na tela.\n\nBom jogo a todos!",
-    "server_status":  "manutencao",
+    "server_status":  "auto",
     "server_ip":  "54.233.10.144",
     "server_port":  3390,
-    "server_message":  "Servidor em manutencao. Voltamos em breve!",
+    "server_message":  "",
     "files":  [
                   {
                       "name":  "Mix.ini",
