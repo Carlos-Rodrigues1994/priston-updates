@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.32",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.32:\n- Launcher atualizado para consultar o status do servidor (ONLINE / MANUTENCAO / OFFLINE) em tempo real diretamente no servidor, sem atraso de cache!\n\nBom jogo a todos!",
+    "version":  "v1.0.33",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.33:\n- Corrigido aviso de manutencao no Launcher (agora limpa a mensagem ao ficar ONLINE e respeita MANUTENCAO sem conflito).\n- Corrigidas notificacoes duplicadas (3x) de Rei do PVP / Top Classe / Cla ao entrar no servidor.\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "54.233.10.144",
     "server_port":  3390,
@@ -39,7 +39,7 @@
                   {
                       "name":  "Launcher.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Launcher.exe",
-                      "md5":  "0c095c0913aaaf9d19b081ee78956b4a",
+                      "md5":  "9067828867d9431bd9419dea8a8400df",
                       "size":  34304
                   },
                   {
