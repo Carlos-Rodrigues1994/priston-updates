@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.34",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.34:\n- Launcher sincronizado em tempo real (ONLINE / MANUTENCAO / OFFLINE) tanto nos PCs dos jogadores quanto na propria VPS.\n\nBom jogo a todos!",
+    "version":  "v1.0.35",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.35:\n- Corrigida leitura do pacote PTSTATUS no Launcher (agora detecta ONLINE / MANUTENCAO em tempo real em menos de 1 segundo em qualquer PC e na VPS).\n\nBom jogo a todos!",
     "server_status":  "manutencao",
     "server_ip":  "54.233.10.144",
     "server_port":  3390,
@@ -39,8 +39,8 @@
                   {
                       "name":  "Launcher.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Launcher.exe",
-                      "md5":  "e09a79e09aed004d61057ff92da4fb55",
-                      "size":  34304
+                      "md5":  "ccb60d1cfea8ebb70e1b07cc46c02586",
+                      "size":  34816
                   },
                   {
                       "name":  "image/Sinimage/Items/Accessory/itOA126.bmp",
