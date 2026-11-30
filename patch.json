@@ -1,10 +1,10 @@
 {
     "version":  "v1.0.34",
     "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.34:\n- Launcher sincronizado em tempo real (ONLINE / MANUTENCAO / OFFLINE) tanto nos PCs dos jogadores quanto na propria VPS.\n\nBom jogo a todos!",
-    "server_status":  "manutencao",
+    "server_status":  "auto",
     "server_ip":  "54.233.10.144",
     "server_port":  3390,
-    "server_message":  "Servidor em manutencao. Voltamos em breve!",
+    "server_message":  "",
     "files":  [
                   {
                       "name":  "Mix.ini",
