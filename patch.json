@@ -2,7 +2,7 @@
     "version":  "v1.0.35",
     "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.35:\n- Corrigida leitura do pacote PTSTATUS no Launcher (agora detecta ONLINE / MANUTENCAO em tempo real em menos de 1 segundo em qualquer PC e na VPS).\n\nBom jogo a todos!",
     "server_status":  "auto",
-    "server_ip":  "54.233.10.144",
+    "server_ip":  "18.231.18.13",
     "server_port":  3390,
     "server_message":  "",
     "files":  [
