@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.38",
-  "news": "Bem-vindo ao OrientePT/PK!\\n\\nAtualizacao v1.0.38:\\n- Novo mapa Coracao de Fogo (Nv. 125+) disponivel no Core Azul!\\n- Novos monstros: Igniculus, Insec, Arqueiro de Lava, Guardiao de Lava, Golem de Magma, Gigante de Lava, Flamo e Boss Dama Flamejante.\\n\\nBom jogo a todos!",
+  "version": "v1.0.39",
+  "news": "Bem-vindo ao OrientePT/PK!\\n\\nAtualizacao v1.0.39:\\n- CoreAzul.ini sincronizado com o mapa Coracao de Fogo (Field 50, Nv. 125+).\\n\\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -159,7 +159,7 @@
     {
       "name": "CoreAzul.ini",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/CoreAzul.ini",
-      "md5": "ab804171150ad79035d6b903f9b0e08a",
+      "md5": "08076cb9094bc742417ba3b3ef0efe90",
       "size": 6466
     },
     {
