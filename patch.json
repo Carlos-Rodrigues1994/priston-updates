@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.41",
-  "news": "Bem-vindo ao OrientePT/PK!\\n\\nAtualizacao v1.0.41:\\n- Numeracao das 5 abas do bau (1 a 5) movida para baixo do peso do bau.\\n- 4 Pedras temporarias (7 dias) individuais para cada aba (BI294 Aba 2, BI295 Aba 3, BI296 Aba 4, BI297 Aba 5).\\n- Tempo restante das abas do bau exibido nos icones Premium laterais!\\n\\nBom jogo a todos!",
+  "version": "v1.0.42",
+  "news": "Bem-vindo ao OrientePT/PK!\\n\\nAtualizacao v1.0.42:\\n- Icones das 4 Pedras do Bau (BI294 a BI297) atualizados para icones de Bau (Bronze, Prata, Ouro e Diamante)!\\n\\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -309,25 +309,25 @@
     {
       "name": "image/Sinimage/Items/Premium/itBI294.bmp",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI294.bmp",
-      "md5": "763315ef9131ad79946f7d23026e1107",
-      "size": 2960
+      "md5": "c83df56d134d818940e8987b6bdbf574",
+      "size": 1552
     },
     {
       "name": "image/Sinimage/Items/Premium/itBI295.bmp",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI295.bmp",
-      "md5": "cc34c831b300e5a21ca8fa99c1d51741",
-      "size": 2960
+      "md5": "9b69f3774f5affd2df5eb35fc472e063",
+      "size": 1552
     },
     {
       "name": "image/Sinimage/Items/Premium/itBI296.bmp",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI296.bmp",
-      "md5": "cd883393b536bab16448ea1fbee943d3",
-      "size": 2960
+      "md5": "c790022e2ce1ec90cf262ac9b00849bb",
+      "size": 1552
     },
     {
       "name": "image/Sinimage/Items/Premium/itBI297.bmp",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI297.bmp",
-      "md5": "f91d31e0be261315ed20c8eefd08ac07",
+      "md5": "8d238dfb18601fb30b387123ffeedb57",
       "size": 1552
     }
   ]
