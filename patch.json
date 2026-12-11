@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.40",
-  "news": "Bem-vindo ao OrientePT/PK!\\n\\nAtualizacao v1.0.40:\\n- Novo sistema de Bau com 5 Abas!\\n- Nova Pedra de Expansao do Bau (BI294): clique com o botao direito para liberar +1 aba no bau (ate 5 abas).\\n\\nBom jogo a todos!",
+  "version": "v1.0.41",
+  "news": "Bem-vindo ao OrientePT/PK!\\n\\nAtualizacao v1.0.41:\\n- Numeracao das 5 abas do bau (1 a 5) movida para baixo do peso do bau.\\n- 4 Pedras temporarias (7 dias) individuais para cada aba (BI294 Aba 2, BI295 Aba 3, BI296 Aba 4, BI297 Aba 5).\\n- Tempo restante das abas do bau exibido nos icones Premium laterais!\\n\\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -9,8 +9,8 @@
     {
       "name": "Game.exe",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-      "md5": "57acc0f44c0268d4e96d4664f6268425",
-      "size": 11003392
+      "md5": "73839d6b2d01bc02c77cd17841ef6d88",
+      "size": 11006464
     },
     {
       "name": "game/images/login/bg1.png",
@@ -309,6 +309,24 @@
     {
       "name": "image/Sinimage/Items/Premium/itBI294.bmp",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI294.bmp",
+      "md5": "763315ef9131ad79946f7d23026e1107",
+      "size": 2960
+    },
+    {
+      "name": "image/Sinimage/Items/Premium/itBI295.bmp",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI295.bmp",
+      "md5": "cc34c831b300e5a21ca8fa99c1d51741",
+      "size": 2960
+    },
+    {
+      "name": "image/Sinimage/Items/Premium/itBI296.bmp",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI296.bmp",
+      "md5": "cd883393b536bab16448ea1fbee943d3",
+      "size": 2960
+    },
+    {
+      "name": "image/Sinimage/Items/Premium/itBI297.bmp",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI297.bmp",
       "md5": "f91d31e0be261315ed20c8eefd08ac07",
       "size": 1552
     }
