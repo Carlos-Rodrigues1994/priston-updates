@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.42",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.42:\n- Ícones das 4 Pedras do Baú (BI294 a BI297) atualizados para ícones de Baú (Bronze, Prata, Ouro e Diamante)!\n\nBom jogo a todos!",
+  "version": "v1.0.43",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.43:\n- Launcher atualizado para leitura instantânea sem cache de 2 minutos!\n- Ícones das 4 Pedras do Baú (BI294 a BI297) atualizados para Baú (Bronze, Prata, Ouro e Diamante).\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -33,7 +33,7 @@
     {
       "name": "Launcher.exe",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Launcher.exe",
-      "md5": "ccb60d1cfea8ebb70e1b07cc46c02586",
+      "md5": "148f50909eec6747a93bd2803bf1f002",
       "size": 34816
     },
     {
