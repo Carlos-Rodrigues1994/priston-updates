@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.45",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.45:\n- Novos ícones oficiais aplicados aos Sheltons Silver Bellum (OS134) e Gold Bellum (OS135)!\n\nBom jogo a todos!",
+  "version": "v1.0.46",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.46:\n- Modelos 3D personalizados no chão adicionados para Silver Bellum (OS134) e Gold Bellum (OS135)!\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -9,7 +9,7 @@
     {
       "name": "Game.exe",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-      "md5": "133af43a4885b11f4bcfc1a3b805709b",
+      "md5": "89d8f6ed674b2dffc6897753c2a59e21",
       "size": 11006464
     },
     {
@@ -341,6 +341,30 @@
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Accessory/itOS135.bmp",
       "md5": "17a488ca4c3f3fc30aa48ab0923be2e7",
       "size": 1550
+    },
+    {
+      "name": "image/Sinimage/Items/DropItem/itos302.smd",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/DropItem/itos302.smd",
+      "md5": "420f053e2de5b583c7d060457c46ab3a",
+      "size": 3560
+    },
+    {
+      "name": "image/Sinimage/Items/DropItem/itos302.tga",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/DropItem/itos302.tga",
+      "md5": "bb4cbcbc46efc9e2259d13f76c9353d6",
+      "size": 2068
+    },
+    {
+      "name": "image/Sinimage/Items/DropItem/itos303.smd",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/DropItem/itos303.smd",
+      "md5": "6426549bf796b0913617df47ad25a76e",
+      "size": 3560
+    },
+    {
+      "name": "image/Sinimage/Items/DropItem/itos303.tga",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/DropItem/itos303.tga",
+      "md5": "bb4cbcbc46efc9e2259d13f76c9353d6",
+      "size": 2068
     }
   ]
 }
