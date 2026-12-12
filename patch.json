@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.43",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.43:\n- Launcher atualizado para leitura instantânea sem cache de 2 minutos!\n- Ícones das 4 Pedras do Baú (BI294 a BI297) atualizados para Baú (Bronze, Prata, Ouro e Diamante).\n\nBom jogo a todos!",
+  "version": "v1.0.44",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.44:\n- Novos Sheltons adicionados ao servidor: Silver Bellum (OS134) e Gold Bellum (OS135)!\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -9,7 +9,7 @@
     {
       "name": "Game.exe",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-      "md5": "73839d6b2d01bc02c77cd17841ef6d88",
+      "md5": "133af43a4885b11f4bcfc1a3b805709b",
       "size": 11006464
     },
     {
@@ -329,6 +329,18 @@
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI297.bmp",
       "md5": "8d238dfb18601fb30b387123ffeedb57",
       "size": 1552
+    },
+    {
+      "name": "image/Sinimage/Items/Accessory/itOS134.bmp",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Accessory/itOS134.bmp",
+      "md5": "a990501d8568848f586278b3c2eac90e",
+      "size": 1550
+    },
+    {
+      "name": "image/Sinimage/Items/Accessory/itOS135.bmp",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Accessory/itOS135.bmp",
+      "md5": "9a93bd1429de20fa6ae3c1eafa366379",
+      "size": 1550
     }
   ]
 }
