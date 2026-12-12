@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.44",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.44:\n- Novos Sheltons adicionados ao servidor: Silver Bellum (OS134) e Gold Bellum (OS135)!\n\nBom jogo a todos!",
+  "version": "v1.0.45",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.45:\n- Novos ícones oficiais aplicados aos Sheltons Silver Bellum (OS134) e Gold Bellum (OS135)!\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -333,13 +333,13 @@
     {
       "name": "image/Sinimage/Items/Accessory/itOS134.bmp",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Accessory/itOS134.bmp",
-      "md5": "a990501d8568848f586278b3c2eac90e",
+      "md5": "d6c898d1c79499c122700a37df214961",
       "size": 1550
     },
     {
       "name": "image/Sinimage/Items/Accessory/itOS135.bmp",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Accessory/itOS135.bmp",
-      "md5": "9a93bd1429de20fa6ae3c1eafa366379",
+      "md5": "17a488ca4c3f3fc30aa48ab0923be2e7",
       "size": 1550
     }
   ]
