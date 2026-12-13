@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.47",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.47:\n- Corrigidas todas as imagens dos itens na Loja de Coins (Armas, Armaduras, Escudos, Trajes, Acessórios e Premium).\n\nBom jogo a todos!",
+  "version": "v1.0.48",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.48:\n- Novo ícone e modelo 3D aplicados ao Amuleto/Colar do Kelvezu (OA127)!\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -40,12 +40,6 @@
       "name": "image/Sinimage/Items/Accessory/itOA126.bmp",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Accessory/itOA126.bmp",
       "md5": "297384135f170d3bd6e20a7e65eaac29",
-      "size": 1552
-    },
-    {
-      "name": "image/Sinimage/Items/Accessory/itOA127.bmp",
-      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Accessory/itOA127.bmp",
-      "md5": "0e9c22a208799c438c5e2837639e9839",
       "size": 1552
     },
     {
@@ -365,6 +359,18 @@
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/DropItem/itos303.tga",
       "md5": "bb4cbcbc46efc9e2259d13f76c9353d6",
       "size": 2068
+    },
+    {
+      "name": "image/Sinimage/Items/Accessory/itOA127.bmp",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Accessory/itOA127.bmp",
+      "md5": "9f687f609d44739ffad120d5d1a663f9",
+      "size": 1552
+    },
+    {
+      "name": "image/Sinimage/Items/DropItem/itOA127.smd",
+      "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/DropItem/itOA127.smd",
+      "md5": "ae830097d4962652ebaf643b42e2b8f9",
+      "size": 4084
     }
   ]
 }
