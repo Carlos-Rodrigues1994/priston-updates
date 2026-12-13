@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.46",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.46:\n- Modelos 3D personalizados no chão adicionados para Silver Bellum (OS134) e Gold Bellum (OS135)!\n\nBom jogo a todos!",
+  "version": "v1.0.47",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.47:\n- Corrigidas todas as imagens dos itens na Loja de Coins (Armas, Armaduras, Escudos, Trajes, Acessórios e Premium).\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -9,7 +9,7 @@
     {
       "name": "Game.exe",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-      "md5": "89d8f6ed674b2dffc6897753c2a59e21",
+      "md5": "ed48b6b9dc67c413a9c390ea6bb96d26",
       "size": 11006464
     },
     {
