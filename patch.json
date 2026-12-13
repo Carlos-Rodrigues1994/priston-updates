@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.49",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.49:\n- Novo Visualizador de Skins no jogo! Pressione Ctrl + Y para testar Trajes, Armaduras, Armas e Escudos direto no seu personagem.\n\nBom jogo a todos!",
+  "version": "v1.0.50",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualização v1.0.50:\n- Visualizador de Skins (Ctrl + Y) atualizado: exibe somente itens Skin (SC101 a SC300) com filtro por Categoria de Classe!\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -9,8 +9,8 @@
     {
       "name": "Game.exe",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-      "md5": "a4d6749f4e2e6dd1a5fc708e87763420",
-      "size": 11026944
+      "md5": "77cdb2b08ee000c4e507e3238c0fc4d4",
+      "size": 11028480
     },
     {
       "name": "game/images/login/bg1.png",
