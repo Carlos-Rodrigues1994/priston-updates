@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.51",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.51:\n- Visualizador de Skins (Ctrl+Y): fotos dos personagens para filtro de classe!\n- Filtro por categoria de item (Lanca, Escudo, Foice, Arco, Espada, Cajado, Garra, Machado, Armadura, Orb e Martelo)!\n- Corrigidos os icones de todas as 200 skins (incluindo pasta Premium e 14 icones faltantes SC189-SC200, SC299-SC300)!\n\nBom jogo a todos!",
+    "version":  "v1.0.52",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.52:\n- Visualizador 3D ao vivo ao lado do painel de Skins (Ctrl+Y), com rotacao 360 graus, auto-rotacao e zoom!\n- Janela do Visualizador de Skins agora fecha apenas pressionando Ctrl+Y!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -9,8 +9,8 @@
                   {
                       "name":  "Game.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-                      "md5":  "f5dabf7f07a09abed17af8f91b0bca04",
-                      "size":  11031040
+                      "md5":  "ecf170bfab834d833439ec06cf5c06f6",
+                      "size":  11035136
                   },
                   {
                       "name":  "game/images/login/bg1.png",
