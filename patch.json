@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.53",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.53:\n- Adicionados 52 novos Trajes (CA250 a CA370) com modelos 3D, texturas e icones para todas as 8 classes!\n- Nova categoria Trajes disponivel no Visualizador 3D de Skins (Ctrl+Y)!\n\nBom jogo a todos!",
+    "version":  "v1.0.54",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.54:\n- Corrigida a camera Delta3D do Visualizador 3D de Skins (Ctrl+Y): o personagem agora aparece ao vivo dentro da caixa 3D vestindo a skin ou traje selecionado!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -9,8 +9,8 @@
                   {
                       "name":  "Game.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-                      "md5":  "ca001155df8832ad7b0e925c325a819d",
-                      "size":  11038720
+                      "md5":  "0c4e32903df1f820eca8f59f0fd27ead",
+                      "size":  11039744
                   },
                   {
                       "name":  "game/images/login/bg1.png",
@@ -149,7 +149,7 @@
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI274.bmp",
                       "md5":  "afd8eb0173d72480490c8a0cf56c809b",
                       "size":  1552
-                  },                  
+                  },
                   {
                       "name":  "image/Sinimage/Help/haTeleport_Field[1].sin",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Help/haTeleport_Field%5B1%5D.sin",
