@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.56",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.56:\n- Corrigido o fechamento ao visualizar/equipar os novos Trajes (suporte nativo a arquivos .inx de 95.268 bytes no carregador)!\n- Visualizador 3D ajustado: personagem mais afastado e sem brilho estourado para exibir as cores reais de cada skin e traje!\n\nBom jogo a todos!",
+    "version":  "v1.0.57",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.57:\n- Corrigido o bug que fazia o personagem ficar na pose de montaria mesmo sem nenhuma montaria equipada!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -9,8 +9,8 @@
                   {
                       "name":  "Game.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-                      "md5":  "9ea227744d74f5e61362454ad44592d0",
-                      "size":  11041280
+                      "md5":  "e479100a1324ce698b6b3bbd65c92b41",
+                      "size":  11041792
                   },
                   {
                       "name":  "game/images/login/bg1.png",
