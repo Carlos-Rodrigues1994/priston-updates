@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.57",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.57:\n- Corrigido o bug que fazia o personagem ficar na pose de montaria mesmo sem nenhuma montaria equipada!\n\nBom jogo a todos!",
+    "version":  "v1.0.58",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.58:\n- Visualizador 3D de Skins (Ctrl+Y) agora exibe exclusivamente codigos SC (SC101 a SC352, incluindo todos os 52 novos trajes como SC301-SC352)!\n- Adicionadas opcoes Comprar Skin (por Coins) e Equipar / Desequipar Skin diretamente no Visualizador 3D!\n- Filtro Minhas para visualizar rapidamente as skins ja adquiridas na sua conta!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -9,8 +9,8 @@
                   {
                       "name":  "Game.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-                      "md5":  "e479100a1324ce698b6b3bbd65c92b41",
-                      "size":  11041792
+                      "md5":  "b69f7afed6677fe891298c8e49532cdf",
+                      "size":  11046912
                   },
                   {
                       "name":  "game/images/login/bg1.png",
@@ -3965,6 +3965,318 @@
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/yakuza_man.tga",
                       "md5":  "aff01916e7b3674dd77df91f0e89461d",
                       "size":  1048620
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC301.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC301.bmp",
+                      "md5":  "f2679478d24c9c73f5120ad830f43b20",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC302.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC302.bmp",
+                      "md5":  "14f608fb0584b19aec50d8f42a1b09b9",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC303.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC303.bmp",
+                      "md5":  "0b9feaa5fe3c2efc3922f8afba2dd219",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC304.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC304.bmp",
+                      "md5":  "29e0f9adf5d0801863dd84ba221324d9",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC305.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC305.bmp",
+                      "md5":  "9092e4712d4b28df1edae10e3d06dd4c",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC306.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC306.bmp",
+                      "md5":  "7738cf65c3cc979482791c4b264c5aa9",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC307.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC307.bmp",
+                      "md5":  "26c97f10caa7d0f58ed4f3f8d0d3aeb2",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC308.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC308.bmp",
+                      "md5":  "f33ce98431f007daefa820f04d2d6b48",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC309.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC309.bmp",
+                      "md5":  "7d9826b173213fa5796df71e21210035",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC310.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC310.bmp",
+                      "md5":  "6caeed77f6582455f41bce13a1068f77",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC311.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC311.bmp",
+                      "md5":  "59041245640e4d472d46e5ef196c9ef6",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC312.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC312.bmp",
+                      "md5":  "b54ee3389212fcbbd2e9cf161399eb36",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC313.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC313.bmp",
+                      "md5":  "1fd49543aecf7ffdd3e43dc998486dbe",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC314.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC314.bmp",
+                      "md5":  "084eba6d6ec1efcd3564e3b1f0deb09d",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC315.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC315.bmp",
+                      "md5":  "a0ca115c54ddc9b2530f5159d2a652da",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC316.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC316.bmp",
+                      "md5":  "089cf24fbade0b750613a3bf62059d19",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC317.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC317.bmp",
+                      "md5":  "d7117eb5a62746ba986b26a01f7423de",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC318.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC318.bmp",
+                      "md5":  "e932d751c66da127cac3fe01d7942d31",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC319.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC319.bmp",
+                      "md5":  "63f34c3f1bbc2aa27bc1ac38169a9958",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC320.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC320.bmp",
+                      "md5":  "90f01dfc629209c60d25bcdc0e184db6",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC321.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC321.bmp",
+                      "md5":  "d1bd397009be97b4c323dec8ad7b9a6e",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC322.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC322.bmp",
+                      "md5":  "829c1852b1ca2ed731e57e8e96ddaedd",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC323.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC323.bmp",
+                      "md5":  "07cf601df69727f2f8bc3eccea38e53e",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC324.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC324.bmp",
+                      "md5":  "4dacde7d64dbfb118d724c419a1e74b9",
+                      "size":  17659
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC325.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC325.bmp",
+                      "md5":  "4296ce0ce1d75cb9a5f1035388178bad",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC326.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC326.bmp",
+                      "md5":  "4d2f68c81e090490dfb45da85518b635",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC327.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC327.bmp",
+                      "md5":  "651a878c48256971f29b18c4224c2439",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC328.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC328.bmp",
+                      "md5":  "d9b539cc4693e9e1ee2f8821df1f698b",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC329.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC329.bmp",
+                      "md5":  "4b93e4e59719655cc2fc4555f3e56886",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC330.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC330.bmp",
+                      "md5":  "7bad50a3e0c2ad57f8574ddffbe6131f",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC331.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC331.bmp",
+                      "md5":  "09a3bac8d9a8572e9a5b0bf5f6d40bce",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC332.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC332.bmp",
+                      "md5":  "59efe39ec2bd2e66dfaa523aea4dfd37",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC333.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC333.bmp",
+                      "md5":  "2c9352396939ac4ba7ab37899c8d4a35",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC334.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC334.bmp",
+                      "md5":  "c285b24e3072f487fa033827f35e0139",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC335.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC335.bmp",
+                      "md5":  "34d45769c45b61e575576519c727a03f",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC336.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC336.bmp",
+                      "md5":  "9b7b6d61f88d9e3d70f494a722e967b5",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC337.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC337.bmp",
+                      "md5":  "cbfd4e3d491d5c82d242d305095e277a",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC338.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC338.bmp",
+                      "md5":  "fb994a3da8e4c01efcc13347f9cd517d",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC339.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC339.bmp",
+                      "md5":  "97e73fb3056f314ca8519e51f80e97d0",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC340.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC340.bmp",
+                      "md5":  "5a640324d8d44acb5cfc5472e173f0e5",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC341.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC341.bmp",
+                      "md5":  "46904a6a90bb318120b8489c5121875c",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC342.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC342.bmp",
+                      "md5":  "eb58d910a01ea8f141ecc560bba04d4b",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC343.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC343.bmp",
+                      "md5":  "8bdaaba32b91403b724c411ba8cf94dc",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC344.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC344.bmp",
+                      "md5":  "0ac6d0ca9a9437911d946226b0f23bc4",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC345.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC345.bmp",
+                      "md5":  "5a70207460d75a4ade209e4e6c4c7663",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC346.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC346.bmp",
+                      "md5":  "74e5d633f381110d7eb6fc339fd3429d",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC347.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC347.bmp",
+                      "md5":  "d2e4688a129189b9e821f6bda6421fee",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC348.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC348.bmp",
+                      "md5":  "fbeceac2ab53be645cfbbddc48e5e811",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC349.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC349.bmp",
+                      "md5":  "c7420239b915d378cf3f779b871e950a",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC350.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC350.bmp",
+                      "md5":  "2baab1be53f78f4f302a5acc7ecb9c8a",
+                      "size":  17654
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC351.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC351.bmp",
+                      "md5":  "e3221feeb3633719a6eb3f8a3281b9f7",
+                      "size":  17656
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Skins/itSC352.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC352.bmp",
+                      "md5":  "00de83a8396b83eeb8281ad8ff3608d8",
+                      "size":  17656
                   }
               ]
 }
