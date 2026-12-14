@@ -149,13 +149,7 @@
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itBI274.bmp",
                       "md5":  "afd8eb0173d72480490c8a0cf56c809b",
                       "size":  1552
-                  },
-                  {
-                      "name":  "CoreAzul.ini",
-                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/CoreAzul.ini",
-                      "md5":  "08076cb9094bc742417ba3b3ef0efe90",
-                      "size":  6466
-                  },
+                  },                  
                   {
                       "name":  "image/Sinimage/Help/haTeleport_Field[1].sin",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Help/haTeleport_Field%5B1%5D.sin",
