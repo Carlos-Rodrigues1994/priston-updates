@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.54",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.54:\n- Corrigida a camera Delta3D do Visualizador 3D de Skins (Ctrl+Y): o personagem agora aparece ao vivo dentro da caixa 3D vestindo a skin ou traje selecionado!\n\nBom jogo a todos!",
+    "version":  "v1.0.55",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.55:\n- Corrigidos 12 icones de Trajes e Skins (convertidos de 32-bit/BI_BITFIELDS para 24-bit BMP padrao do Priston Tale) para exibicao correta no inventario e no Visualizador 3D!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -489,8 +489,8 @@
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA283.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA283.bmp",
-                      "md5":  "8f701635c376369ab254f1a4a27225ba",
-                      "size":  22584
+                      "md5":  "26c97f10caa7d0f58ed4f3f8d0d3aeb2",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA284.bmp",
@@ -513,8 +513,8 @@
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA297.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA297.bmp",
-                      "md5":  "410bee33a9936aa4e0ebf53ec35f9f28",
-                      "size":  23288
+                      "md5":  "59041245640e4d472d46e5ef196c9ef6",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA306.bmp",
@@ -525,14 +525,14 @@
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA310.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA310.bmp",
-                      "md5":  "8cdc7e72a2b846318a63842f490de1fa",
-                      "size":  23288
+                      "md5":  "1fd49543aecf7ffdd3e43dc998486dbe",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA311.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA311.bmp",
-                      "md5":  "4ab73f3b00c7fd0093ced66dc3a6b813",
-                      "size":  23288
+                      "md5":  "084eba6d6ec1efcd3564e3b1f0deb09d",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA320.bmp",
@@ -585,8 +585,8 @@
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA337.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA337.bmp",
-                      "md5":  "b21e9de75840c4f9c9af5c1e7a27057e",
-                      "size":  23291
+                      "md5":  "07cf601df69727f2f8bc3eccea38e53e",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA338.bmp",
@@ -621,14 +621,14 @@
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA347.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA347.bmp",
-                      "md5":  "343e515767a3050e4590d819679427c1",
-                      "size":  23382
+                      "md5":  "4b93e4e59719655cc2fc4555f3e56886",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA348.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA348.bmp",
-                      "md5":  "c67690aad1eb6adf2208e3cda1f1b256",
-                      "size":  23382
+                      "md5":  "7bad50a3e0c2ad57f8574ddffbe6131f",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA349.bmp",
@@ -729,26 +729,26 @@
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA365.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA365.bmp",
-                      "md5":  "160a31a188572161751b62622c48f6ff",
-                      "size":  23288
+                      "md5":  "d2e4688a129189b9e821f6bda6421fee",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA366.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA366.bmp",
-                      "md5":  "dd2508657890fb301b1f77a7bbdab179",
-                      "size":  23288
+                      "md5":  "fbeceac2ab53be645cfbbddc48e5e811",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA367.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA367.bmp",
-                      "md5":  "77ccb8fe31f3d24074b49771228a16cd",
-                      "size":  23288
+                      "md5":  "c7420239b915d378cf3f779b871e950a",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA368.bmp",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Defense/itCA368.bmp",
-                      "md5":  "e084d4485cff1a974828673dc725ef7f",
-                      "size":  23288
+                      "md5":  "2baab1be53f78f4f302a5acc7ecb9c8a",
+                      "size":  17654
                   },
                   {
                       "name":  "image/Sinimage/Items/Defense/itCA369.bmp",
