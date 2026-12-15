@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.60",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.60:\n- Corrigidos todos os 87 modelos 3D (.smd) dos novos trajes SC301-SC352 (convertidos de SMD Ver 0.66 para Ver 0.62 nativo do cliente), eliminando fechamentos ao visualizar ou equipar qualquer skin!\n\nBom jogo a todos!",
+    "version":  "v1.0.61",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.61:\n- Saldo de Coins do Visualizador de Skins (Ctrl+Y) agora sincroniza em tempo real com a Loja de Coins!\n- Carregador de modelos 3D (.smd) blindado contra fechamentos (fseek exato + protecao SEH + fallback automatico)!\n- Icone itSC241.bmp corrigido para 24-bit e adicionado fallback DirectX para exibicao garantida de todos os icones SC!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -9,8 +9,8 @@
                   {
                       "name":  "Game.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-                      "md5":  "b69f7afed6677fe891298c8e49532cdf",
-                      "size":  11046912
+                      "md5":  "ad158da0e62e5267e2d3721709ecaf33",
+                      "size":  11047424
                   },
                   {
                       "name":  "game/images/login/bg1.png",
@@ -4403,6 +4403,12 @@
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Bellatra/BL_loding.bmp",
                       "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
                       "size":  1440054
+                  },
+                  {
+                      "name":  "image/Sinimage/Items/Premium/itsc241.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Premium/itsc241.bmp",
+                      "md5":  "979e52900c480d18d7c698d373b24004",
+                      "size":  6038
                   }
               ]
 }
