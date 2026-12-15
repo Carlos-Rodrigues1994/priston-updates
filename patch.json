@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.58",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.58:\n- Visualizador 3D de Skins (Ctrl+Y) agora exibe exclusivamente codigos SC (SC101 a SC352, incluindo todos os 52 novos trajes como SC301-SC352)!\n- Adicionadas opcoes Comprar Skin (por Coins) e Equipar / Desequipar Skin diretamente no Visualizador 3D!\n- Filtro Minhas para visualizar rapidamente as skins ja adquiridas na sua conta!\n\nBom jogo a todos!",
+    "version":  "v1.0.59",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.59:\n- Novas telas de Login, Carregamento (Loading) e Bellatra exclusivas do OrientePT/PK (removidas todas as referencias antigas do DracoPT)!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -15,8 +15,8 @@
                   {
                       "name":  "game/images/login/bg1.png",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/game/images/login/bg1.png",
-                      "md5":  "0fb22fb5166f5d6373711ba8e26a285c",
-                      "size":  6129748
+                      "md5":  "e45b561c4578be454bc81bdcc2351967",
+                      "size":  4637874
                   },
                   {
                       "name":  "game/images/premium/Vip.png",
@@ -4277,6 +4277,132 @@
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Sinimage/Items/Skins/itSC352.bmp",
                       "md5":  "00de83a8396b83eeb8281ad8ff3608d8",
                       "size":  17656
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/Map.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/Map.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-all-all.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-all-all.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-all-mrin.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-all-mrin.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-all-tscr.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-all-tscr.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-logo-RNS.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-logo-RNS.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-logo-RNS2.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-logo-RNS2.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-logo-RNS3.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-logo-RNS3.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-tw-nvsc.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-tw-nvsc.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-tw-pillai.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-tw-pillai.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-tw-rica.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-tw-rica.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-user_001.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-user_001.bmp",
+                      "md5":  "93ab7caedc61ddfb0c6df9ec5976326d",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-SOD.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-SOD.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-ch-ac.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-ch-ac.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-ch-at.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-ch-at.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-ch-ft.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-ch-ft.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-ch-knight.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-ch-knight.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-ch-meca.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-ch-meca.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-ch-mg.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-ch-mg.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-ch-pk.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-ch-pk.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "StartImage/login/Loading/map-ch-pt.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/StartImage/login/Loading/map-ch-pt.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
+                  },
+                  {
+                      "name":  "image/Bellatra/BL_loding.bmp",
+                      "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/image/Bellatra/BL_loding.bmp",
+                      "md5":  "e1ef445c2007d1265bb61d9cd04842dd",
+                      "size":  1440054
                   }
               ]
 }
