@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.59",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.59:\n- Novas telas de Login, Carregamento (Loading) e Bellatra exclusivas do OrientePT/PK (removidas todas as referencias antigas do DracoPT)!\n\nBom jogo a todos!",
+    "version":  "v1.0.60",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.60:\n- Corrigidos todos os 87 modelos 3D (.smd) dos novos trajes SC301-SC352 (convertidos de SMD Ver 0.66 para Ver 0.62 nativo do cliente), eliminando fechamentos ao visualizar ou equipar qualquer skin!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -2511,8 +2511,8 @@
                   {
                       "name":  "char/tmABCD/CmfbB2F.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CmfbB2F.smd",
-                      "md5":  "58a6c5baa050b0f2a77e5f745ff79c8f",
-                      "size":  92448
+                      "md5":  "0e9a83457b420618eb0e65a53a02ff52",
+                      "size":  127312
                   },
                   {
                       "name":  "char/tmABCD/CmfbB72.smd",
@@ -2553,7 +2553,7 @@
                   {
                       "name":  "char/tmABCD/CmfbBX9.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CmfbBX9.smd",
-                      "md5":  "969c72e7946e761b7f548f4207e29cc9",
+                      "md5":  "4d58575d84ecf93be808e5bf86cc3f5b",
                       "size":  115105
                   },
                   {
@@ -2577,8 +2577,8 @@
                   {
                       "name":  "char/tmABCD/CmfbC2F.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CmfbC2F.smd",
-                      "md5":  "d1d29a73ceb38790a59ff0bd51f29588",
-                      "size":  92830
+                      "md5":  "3a8eb40038d801adf622f5d040903a13",
+                      "size":  126496
                   },
                   {
                       "name":  "char/tmABCD/CmfbC72.smd",
@@ -2619,13 +2619,13 @@
                   {
                       "name":  "char/tmABCD/CmfbCX9.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CmfbCX9.smd",
-                      "md5":  "29f121a16ba7ae1e93bf674e9dade1a1",
+                      "md5":  "b0cc0fcaf9b78c66d90080343f92b863",
                       "size":  115429
                   },
                   {
                       "name":  "char/tmABCD/CmmbA_6z.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CmmbA_6z.smd",
-                      "md5":  "604f378ff17b3d13540d6bb274f4f9ab",
+                      "md5":  "d434c393d41394ea8d071aaa98cdc62c",
                       "size":  91294
                   },
                   {
@@ -2643,8 +2643,8 @@
                   {
                       "name":  "char/tmABCD/CmmbA2F.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CmmbA2F.smd",
-                      "md5":  "0be8644e70800f9953e76630fb10c674",
-                      "size":  76598
+                      "md5":  "e8296f452296423d27a19737f4eadfb4",
+                      "size":  133294
                   },
                   {
                       "name":  "char/tmABCD/CmmbA3y.smd",
@@ -2679,7 +2679,7 @@
                   {
                       "name":  "char/tmABCD/CmmbD_6z.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CmmbD_6z.smd",
-                      "md5":  "91201208c9589760819a1d79b00a1364",
+                      "md5":  "c9aec4c53ce8e4a892d3ae242c37436b",
                       "size":  92862
                   },
                   {
@@ -2697,8 +2697,8 @@
                   {
                       "name":  "char/tmABCD/CmmbD2F.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CmmbD2F.smd",
-                      "md5":  "753a193a0e9c8049ef5a80b1036198a4",
-                      "size":  76596
+                      "md5":  "78f57b56431ad915befe11279b55f655",
+                      "size":  133855
                   },
                   {
                       "name":  "char/tmABCD/CmmbD3y.smd",
@@ -2919,8 +2919,8 @@
                   {
                       "name":  "char/tmABCD/CtfbD2F.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CtfbD2F.smd",
-                      "md5":  "81880b59da62354fab7dee4739d34b0b",
-                      "size":  92830
+                      "md5":  "da85b3c54e0a04a47afe3583cb34f3d2",
+                      "size":  127312
                   },
                   {
                       "name":  "char/tmABCD/CtfbD72.smd",
@@ -2955,13 +2955,13 @@
                   {
                       "name":  "char/tmABCD/CtfbDX9.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CtfbDX9.smd",
-                      "md5":  "c15f942e0d4dbc9f89213ebf084ef5a3",
+                      "md5":  "b7f9920d4716682203d26c2fba0894c6",
                       "size":  115105
                   },
                   {
                       "name":  "char/tmABCD/CtmbA0_6z.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CtmbA0_6z.smd",
-                      "md5":  "af7ae82d31a6bf0695ae90ffd51976c1",
+                      "md5":  "8420ffc78c802a71ad2fd6ba91696d15",
                       "size":  91294
                   },
                   {
@@ -2985,8 +2985,8 @@
                   {
                       "name":  "char/tmABCD/CtmbA2F.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CtmbA2F.smd",
-                      "md5":  "476fb9ca1176be60abc5096f75836251",
-                      "size":  76596
+                      "md5":  "59bbbc5bd2e6f6466de012fc7f5ba723",
+                      "size":  133295
                   },
                   {
                       "name":  "char/tmABCD/CtmbA3y.smd",
@@ -3015,7 +3015,7 @@
                   {
                       "name":  "char/tmABCD/CtmbB006z.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CtmbB006z.smd",
-                      "md5":  "25d0e87486ddc9b88979f82e052099db",
+                      "md5":  "338233a6eff7ae35c043ac7446a01870",
                       "size":  91686
                   },
                   {
@@ -3039,8 +3039,8 @@
                   {
                       "name":  "char/tmABCD/CtmbB2F.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CtmbB2F.smd",
-                      "md5":  "1d2529de4ca96c47d70591404e586d47",
-                      "size":  76595
+                      "md5":  "eef66df6e3160c255ccc02fe5e797795",
+                      "size":  133294
                   },
                   {
                       "name":  "char/tmABCD/CtmbB3y.smd",
@@ -3069,7 +3069,7 @@
                   {
                       "name":  "char/tmABCD/CtmbC0_6z.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CtmbC0_6z.smd",
-                      "md5":  "200952a5040b4773eebfa9cd58524f16",
+                      "md5":  "db042f9bdbf512e174025d2c2c3917bc",
                       "size":  91686
                   },
                   {
@@ -3093,8 +3093,8 @@
                   {
                       "name":  "char/tmABCD/CtmbC2F.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/CtmbC2F.smd",
-                      "md5":  "bc8072dfa289f965f3e491aacb292819",
-                      "size":  76596
+                      "md5":  "a787b6cfd0a5e46f27bb6927a63adcc3",
+                      "size":  133295
                   },
                   {
                       "name":  "char/tmABCD/CtmbC3y.smd",
@@ -3249,49 +3249,49 @@
                   {
                       "name":  "char/tmABCD/n400a.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/n400a.smd",
-                      "md5":  "c32f095ffb8eb4ac1414f34aebd7b6a1",
+                      "md5":  "2b873f3d5bb0aea7cb4825f024a84b1e",
                       "size":  546962
                   },
                   {
                       "name":  "char/tmABCD/n400f.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/n400f.smd",
-                      "md5":  "f176278d5b4a7bc97078c9da40a85f30",
+                      "md5":  "6f5eb03d562720aae099e32d80a660ea",
                       "size":  547864
                   },
                   {
                       "name":  "char/tmABCD/n400g.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/n400g.smd",
-                      "md5":  "f471af00dfbd4714820d3629c2bd79ca",
+                      "md5":  "5d6492e739b89bc47eed39c1d04dbc32",
                       "size":  547864
                   },
                   {
                       "name":  "char/tmABCD/n400k.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/n400k.smd",
-                      "md5":  "65b8e2764c99eca1637bfcabde453342",
+                      "md5":  "f1df3fb72f6ad41a60b7bd72f5880d55",
                       "size":  547864
                   },
                   {
                       "name":  "char/tmABCD/n400m.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/n400m.smd",
-                      "md5":  "0d9ab25eb95a87d482bedc9f22785f19",
+                      "md5":  "2da7642a55db8705aca89c6840b3fef7",
                       "size":  547864
                   },
                   {
                       "name":  "char/tmABCD/n400p.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/n400p.smd",
-                      "md5":  "b77ea24daa9a7e5196ef289c67aa9717",
+                      "md5":  "612de7e796c97ce236c49c4198e0d3ba",
                       "size":  547864
                   },
                   {
                       "name":  "char/tmABCD/n400r.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/n400r.smd",
-                      "md5":  "1c79e77bc9596e0ab386baf919c2c1e5",
+                      "md5":  "d5f251152aa5de92bd1ec1d514c21bf7",
                       "size":  507506
                   },
                   {
                       "name":  "char/tmABCD/n400t.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/n400t.smd",
-                      "md5":  "7807a4f43df725e53339d5720c8011f2",
+                      "md5":  "7553b8b7115462004c8458c2df8e017d",
                       "size":  546962
                   },
                   {
@@ -3393,295 +3393,295 @@
                   {
                       "name":  "char/tmABCD/ptm_costume_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume_as.smd",
-                      "md5":  "90c934457f93304a45c1a5022f3465ae",
+                      "md5":  "9d4b524222097410ec349356ee7d7fb4",
                       "size":  540890
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume_ks.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume_ks.smd",
-                      "md5":  "6d69efbf62c1dede1e1ebaa7a62e6c23",
+                      "md5":  "2a0c850ebb46b51d7a12a653ac8ab315",
                       "size":  576521
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume_male.smd",
-                      "md5":  "dcc6f8191859d8d7cd66afa262c942dd",
+                      "md5":  "78821ece224a9b618eb95bc0beed4faa",
                       "size":  567285
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume_prs.smd",
-                      "md5":  "e0e21de9ca48d841e99ad51bbc8a040f",
+                      "md5":  "bbcd360f814538730aa403c56b7aa3aa",
                       "size":  541248
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume02_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume02_as.smd",
-                      "md5":  "586d52b8295f136c7fdf7748dc2fb596",
+                      "md5":  "9e344a2f3df9ac5a2a1cdd1caed459f6",
                       "size":  385166
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume02_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume02_male.smd",
-                      "md5":  "4aea5e6509ac77d9390ccb88fc6616c8",
+                      "md5":  "0b4469278b82f5515aaf444813729edb",
                       "size":  474146
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume02_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume02_prs.smd",
-                      "md5":  "a4f15751bf6ebb6d6014878e551ac581",
+                      "md5":  "6db1389ccff004b5a645fdc4e585096f",
                       "size":  385226
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume05_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume05_as.smd",
-                      "md5":  "169a84217f4631390b410d42419c08c3",
+                      "md5":  "079e43638e35e45e8cdfb073397df5ce",
                       "size":  477782
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume05_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume05_male.smd",
-                      "md5":  "13990f9f833616452d05e02073f8b439",
+                      "md5":  "0b2501f59f3290a3c58225c46c63c362",
                       "size":  326994
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume05_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume05_prs.smd",
-                      "md5":  "c0c109844a96c2b6b636db54e820077d",
+                      "md5":  "bb5e66d2daaed55f0ca4624c09a22f0b",
                       "size":  477782
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume07_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume07_as.smd",
-                      "md5":  "e53ee8f77451b4a85609133a8542f4f7",
+                      "md5":  "d3ede2ed236cef8aed00ee70d24c3192",
                       "size":  291218
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume07_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume07_male.smd",
-                      "md5":  "f6d789d4065e08bd7e19c1e3c272d588",
+                      "md5":  "fe3d0402f649348d55b512555dff9035",
                       "size":  568726
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume07_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume07_prs.smd",
-                      "md5":  "29083c252a8c09a23276a51ec47c8fc8",
+                      "md5":  "40d60c9de2f1270f341c94acddc2fb77",
                       "size":  291218
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume09_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume09_as.smd",
-                      "md5":  "fddf05cafa6e82eb2192ac57f5b9f2f4",
+                      "md5":  "d74f358e04224fdd9904b634e3bb2fbf",
                       "size":  244558
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume09_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume09_male.smd",
-                      "md5":  "a9d552e9093db9accc89bd39b9f0379c",
+                      "md5":  "9d6100edceb8169f71d1552eb09cd632",
                       "size":  177990
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume09_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume09_prs.smd",
-                      "md5":  "c239bbf626a9efbebf96741d18a0b791",
+                      "md5":  "a96eb46495c3749889648ff301e29f64",
                       "size":  244738
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume10_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume10_as.smd",
-                      "md5":  "620cacec10295d01da1d25ffe8018036",
+                      "md5":  "93f708e825b8bbc9028abb465c5c0bc8",
                       "size":  440866
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume10_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume10_male.smd",
-                      "md5":  "b7f75f11316ac24dd5cb51f35ae6211e",
+                      "md5":  "df7a3de5a750b8d896f9043d3167f459",
                       "size":  509698
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume10_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume10_prs.smd",
-                      "md5":  "3c2dfc51b8e72c68b2b487b8eb96e4a4",
+                      "md5":  "d9c9965d10dbdba08ca03beab035a609",
                       "size":  440386
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume11_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume11_as.smd",
-                      "md5":  "3567d5b5ffb16ca70e5d80f13fb8b032",
+                      "md5":  "0723a63d93398383c31892e3ddbc8e27",
                       "size":  419162
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume11_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume11_male.smd",
-                      "md5":  "57edcbd88783e772596f3d04d333d909",
+                      "md5":  "7b6ee88e6fe9374e0279a3ce819775a3",
                       "size":  394222
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume11_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume11_prs.smd",
-                      "md5":  "2bff6205762c7f15ab08b39fbf0952be",
+                      "md5":  "a060d76bf7aecea20be9ad07811b6777",
                       "size":  419162
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume12_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume12_as.smd",
-                      "md5":  "794c78e922487b8815eef0275879c06c",
+                      "md5":  "41348cb5999807cc337eaaf3691d4992",
                       "size":  328022
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume12_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume12_male.smd",
-                      "md5":  "cf08acd5e0a766d2ef0614ec34dd68ad",
+                      "md5":  "b80f208abbcb09156e96f1a87f57ff4e",
                       "size":  364582
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume12_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume12_prs.smd",
-                      "md5":  "786287ab694b4114f2317ac2d3744c79",
+                      "md5":  "b5ea6cd003c0bb5333d422d061dd0154",
                       "size":  328022
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume13_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume13_as.smd",
-                      "md5":  "1b0146825931b378222adcdd002583a9",
+                      "md5":  "1983c8123232e80380d9b6656267a5f9",
                       "size":  316922
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume13_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume13_male.smd",
-                      "md5":  "fa88eab39ef0ac5edcd0516f9ca74fbd",
+                      "md5":  "d5451350bbd8b001c06a6da468487951",
                       "size":  255254
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume13_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume13_prs.smd",
-                      "md5":  "a2b824d3ff071e0000eb962e95fe6f61",
+                      "md5":  "2c03cef604f6789fdd7ebad4d86352e4",
                       "size":  316922
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume14_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume14_as.smd",
-                      "md5":  "bb561457738901c52139b32f0d9a4b49",
+                      "md5":  "ab88afea1edac78f0c2a3dbd201cb1f4",
                       "size":  271878
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume14_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume14_male.smd",
-                      "md5":  "cecc83325e64758318949e94c658c702",
+                      "md5":  "75cd61421442ad5c52e2ad5d7b146c3b",
                       "size":  285670
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume14_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume14_prs.smd",
-                      "md5":  "c912b2f9357fa8c27f80b61dc9dee807",
+                      "md5":  "419bd9d9e24829e1360ccc2528ae374c",
                       "size":  274214
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume15_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume15_as.smd",
-                      "md5":  "729ed923647073e42d2bc2394bb99257",
+                      "md5":  "5089476b11dc8d3620bb8f354089e639",
                       "size":  350522
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume15_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume15_male.smd",
-                      "md5":  "800b8fe578c98644e48dbf2c7b6bcc95",
+                      "md5":  "1b0230e60c417defdad983e8283e839d",
                       "size":  315486
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume15_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume15_prs.smd",
-                      "md5":  "10b9b43c02e9f58666a7a97bf3ada6a1",
+                      "md5":  "6a2da9f50d3ae017ce40df2530318868",
                       "size":  353218
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume16_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume16_as.smd",
-                      "md5":  "b1f0d3f389c49d950647e580155496dd",
+                      "md5":  "7b15b8087b9cebad4e81ca9cdf26459e",
                       "size":  489498
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume16_ASS.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume16_ASS.smd",
-                      "md5":  "d533bb2ed4947e863a991a5a47d7a9f4",
+                      "md5":  "d682e72d536300d5fa49ded07d6753af",
                       "size":  489498
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume16_ks.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume16_ks.smd",
-                      "md5":  "15c0e18816f4e11285608d2fd21c2914",
+                      "md5":  "a282d4dab10dd18928cb773ac5e1bc16",
                       "size":  493006
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume16_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume16_male.smd",
-                      "md5":  "fbfd0a570027c853deda9f4addca5acf",
+                      "md5":  "73ecb2a5c95dd96e225064a137621782",
                       "size":  379646
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume16_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume16_prs.smd",
-                      "md5":  "415f09b912c314f59cab67922c0a766d",
+                      "md5":  "1bdaaff5dbb37876b6509fdd098cbaaf",
                       "size":  489498
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume17_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume17_as.smd",
-                      "md5":  "045e9e0e02b71cfa2afb19d0eac1c6f8",
+                      "md5":  "bd3185475214071b70679f6a830494d9",
                       "size":  417562
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume17_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume17_male.smd",
-                      "md5":  "6a1aa75dde8d7dd99f086d882db97879",
+                      "md5":  "4cfd23d6e150b4cf485f5e3deeac5d0d",
                       "size":  374454
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume17_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume17_prs.smd",
-                      "md5":  "d77095e1a2e975232c5dff898cca68f7",
+                      "md5":  "f964311db9cf76d23682919b603f7cf7",
                       "size":  417862
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume20_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume20_as.smd",
-                      "md5":  "11395dc3668749ed1fdab090f9858b35",
+                      "md5":  "c6b9aa24f9184007fb4cff6276558ea4",
                       "size":  343522
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume20_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume20_male.smd",
-                      "md5":  "6aae2566eb9cba14b985cf41ff3dccdc",
+                      "md5":  "b2f608f875aa3c5ca06b5d4cd9a778fe",
                       "size":  499134
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume20_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume20_prs.smd",
-                      "md5":  "87004a33deff92ab63592341dda980a6",
+                      "md5":  "d81558dff41459686601f4ab97251995",
                       "size":  343522
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume21_as.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume21_as.smd",
-                      "md5":  "b9f1e9b52e9a2057add2e0a6fd933072",
+                      "md5":  "1a8af9b0e9890b16b384e7013440e396",
                       "size":  365962
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume21_ks.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume21_ks.smd",
-                      "md5":  "ea592f15016ba9765ea96e7128fcd7c3",
+                      "md5":  "12e6e8140c817ddeef7c05b7232fac59",
                       "size":  372446
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume21_male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume21_male.smd",
-                      "md5":  "f8c028eca500ef2278b37b42951c2596",
+                      "md5":  "7777114a3e1d7e5081552013b67be67d",
                       "size":  350990
                   },
                   {
                       "name":  "char/tmABCD/ptm_costume21_prs.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_costume21_prs.smd",
-                      "md5":  "2932e11ff676171b3758b14ca09b80ab",
+                      "md5":  "30e846eeca573ccefca5e6739263221e",
                       "size":  388534
                   },
                   {
@@ -3693,7 +3693,7 @@
                   {
                       "name":  "char/tmABCD/ptm_femAF.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_femAF.smd",
-                      "md5":  "b149145ba68f22ba90323022322c6249",
+                      "md5":  "1d5bbbe5eb89a395591df714ed752088",
                       "size":  105098
                   },
                   {
@@ -3729,7 +3729,7 @@
                   {
                       "name":  "char/tmABCD/ptm_prsAF.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/ptm_prsAF.smd",
-                      "md5":  "ff944888ec96810ae4cf40a8c7caedb3",
+                      "md5":  "3163d911b15a0cabfd6633ca0d95f7ff",
                       "size":  105098
                   },
                   {
@@ -3801,19 +3801,19 @@
                   {
                       "name":  "char/tmABCD/traje1_arctalef1.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/traje1_arctalef1.smd",
-                      "md5":  "40315a47e391b666e375debd0fdc365a",
+                      "md5":  "2d1eb9ab6a947b1de883ba6bf8c3706b",
                       "size":  1067517
                   },
                   {
                       "name":  "char/tmABCD/traje1_arctalem1.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/traje1_arctalem1.smd",
-                      "md5":  "99a966c46dc58590558087ea33cc9978",
+                      "md5":  "e643e39dc46add3b57ba26e0afac6ae6",
                       "size":  1114131
                   },
                   {
                       "name":  "char/tmABCD/traje1_arctalem2.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/traje1_arctalem2.smd",
-                      "md5":  "8242804a6debcef44e613f7fbbc24688",
+                      "md5":  "89f44efbcac87cfe0855dbd92d0abfc9",
                       "size":  1056237
                   },
                   {
@@ -3849,31 +3849,31 @@
                   {
                       "name":  "char/tmABCD/traje2_arctalef1.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/traje2_arctalef1.smd",
-                      "md5":  "395d5fcbf201b34fef49f6626c73c994",
+                      "md5":  "49977bee7148bd6b5059120c0f1442f2",
                       "size":  1026185
                   },
                   {
                       "name":  "char/tmABCD/traje2_arctalef2.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/traje2_arctalef2.smd",
-                      "md5":  "abcc33dbac78347403aedcc8889f9158",
+                      "md5":  "7e8eff1725d79e799ad386d51bcec6ec",
                       "size":  1026245
                   },
                   {
                       "name":  "char/tmABCD/traje2_arctalem1.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/traje2_arctalem1.smd",
-                      "md5":  "83d9a33d34db4a6e5e5338027020f438",
+                      "md5":  "fe687d5add6ac909288645c84d1658f4",
                       "size":  1071319
                   },
                   {
                       "name":  "char/tmABCD/traje2_arctalem2.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/traje2_arctalem2.smd",
-                      "md5":  "400610e022294a0bbe83ee88f0af3e28",
+                      "md5":  "869af4b0b1144e8ca52c1d98ba69b355",
                       "size":  1012397
                   },
                   {
                       "name":  "char/tmABCD/traje2_arctalem3.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/traje2_arctalem3.smd",
-                      "md5":  "fba1a368ab3b6c3053a45f97db984aae",
+                      "md5":  "bd3931eaf2c7302e8534d0b3b28458b1",
                       "size":  1012397
                   },
                   {
@@ -3885,7 +3885,7 @@
                   {
                       "name":  "char/tmABCD/Valentine_AS.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/Valentine_AS.smd",
-                      "md5":  "35ca817ea5cbb81f3c98ea7ce6e06ea7",
+                      "md5":  "15d61746ca889cd2dd13c58271a04c66",
                       "size":  224847
                   },
                   {
@@ -3897,7 +3897,7 @@
                   {
                       "name":  "char/tmABCD/Valentine_ATA.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/Valentine_ATA.smd",
-                      "md5":  "24ebaae90373ada9d036018c563560ff",
+                      "md5":  "e12f67a260a9c634d61a788fca127608",
                       "size":  224847
                   },
                   {
@@ -3915,7 +3915,7 @@
                   {
                       "name":  "char/tmABCD/Valentine_Male.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/Valentine_Male.smd",
-                      "md5":  "16e115a10c95fb0165a353b74e457259",
+                      "md5":  "56f04bfbba373e943860bb77640b237b",
                       "size":  131517
                   },
                   {
@@ -3939,7 +3939,7 @@
                   {
                       "name":  "char/tmABCD/Valentine_PRS.smd",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/char/tmABCD/Valentine_PRS.smd",
-                      "md5":  "2b0893cab3b911d3ba47d8b3f647e615",
+                      "md5":  "9904731958c629885b0b919b5bbcd9c9",
                       "size":  224787
                   },
                   {
