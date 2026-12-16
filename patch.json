@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.61",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.61:\n- Saldo de Coins do Visualizador de Skins (Ctrl+Y) agora sincroniza em tempo real com a Loja de Coins!\n- Carregador de modelos 3D (.smd) blindado contra fechamentos (fseek exato + protecao SEH + fallback automatico)!\n- Icone itSC241.bmp corrigido para 24-bit e adicionado fallback DirectX para exibicao garantida de todos os icones SC!\n\nBom jogo a todos!",
+    "version":  "v1.0.62",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.62:\n- Corrigida a inicializacao do Game.exe (liberado o carregamento de mapas SMD Stage Ver 0.72 na tela de login/selecao mantendo a protecao anti-crash nas skins)!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -9,7 +9,7 @@
                   {
                       "name":  "Game.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-                      "md5":  "ad158da0e62e5267e2d3721709ecaf33",
+                      "md5":  "cfa9dbb34a2a23719ed8913dff0e0866",
                       "size":  11047424
                   },
                   {
