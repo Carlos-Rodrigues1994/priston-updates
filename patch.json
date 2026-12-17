@@ -1,6 +1,6 @@
 {
-    "version":  "v1.0.62",
-    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.62:\n- Corrigida a inicializacao do Game.exe (liberado o carregamento de mapas SMD Stage Ver 0.72 na tela de login/selecao mantendo a protecao anti-crash nas skins)!\n\nBom jogo a todos!",
+    "version":  "v1.0.63",
+    "news":  "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.63:\n- Todas as 252 skins (SC101-SC352) renomeadas em sequencia por categoria (Skin Armo 1..25, Skin Lanca 1..16, Skin Foice 1..26, Skin Espada 1..20, Skin Arco 1..15, Skin Machado 1..33, Skin Garra 1..19, Skin Martelo 1..14, Skin Cajado 1..16, Skin Escudo 1..16 e Skin Traje 1..52)!\n\nBom jogo a todos!",
     "server_status":  "auto",
     "server_ip":  "35.198.47.153",
     "server_port":  3390,
@@ -9,7 +9,7 @@
                   {
                       "name":  "Game.exe",
                       "url":  "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-                      "md5":  "cfa9dbb34a2a23719ed8913dff0e0866",
+                      "md5":  "f690256211ce70af06c45a8f3c8bf59b",
                       "size":  11047424
                   },
                   {
