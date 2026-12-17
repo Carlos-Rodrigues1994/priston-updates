@@ -1,6 +1,6 @@
 {
-  "version": "1.0.64",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.64:\n- 52 novas skins (SC301-SC352) convertidas para Skins de Armadura (Skin Armo 26 a 77)!\n- Ao comprar ou equipar uma skin no Ctrl+Y, o visual (icone + 3D) e aplicado diretamente no item equipado!\n\nBom jogo a todos!",
+  "version": "1.0.65",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.65:\n- Corrigido carregamento das novas skins SC301 a SC352 no servidor (ID <= 252)!\n- Corrigida exibicao dos nomes numerados (Skin Armo 1..77, etc.) no visualizador Ctrl+Y!\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -9,7 +9,7 @@
     {
       "name": "Game.exe",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-      "md5": "d58f6b3487d329df8b3f0636a7a26b11",
+      "md5": "f628634c4194e9e88e7ed5820b2367d5",
       "size": 11052032
     },
     {
