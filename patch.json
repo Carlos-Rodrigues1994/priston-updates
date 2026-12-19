@@ -1,6 +1,6 @@
 {
-  "version": "1.0.67",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.67:\n- Corrigido fechamento (crash) ao visualizar skins no Visualizador 3D (Ctrl+Y): adicionada protecao contra PatLoading concorrente, fila de troca segura e protecao SEH!\n\nBom jogo a todos!",
+  "version": "1.0.68",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.68:\n- Corrigido crash (use-after-free) em smLoaderThreadProc quando um arquivo 3D de armadura/skin nao era encontrado no cliente!\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -9,7 +9,7 @@
     {
       "name": "Game.exe",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-      "md5": "a6d7fdd29cfd82b7524f517282e045dd",
+      "md5": "b156fe4135ed3f99f4f01c01fdd69838",
       "size": 11052544
     },
     {
