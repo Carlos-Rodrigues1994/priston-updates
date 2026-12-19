@@ -1,6 +1,6 @@
 {
-  "version": "1.0.65",
-  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.65:\n- Corrigido carregamento das novas skins SC301 a SC352 no servidor (ID <= 252)!\n- Corrigida exibicao dos nomes numerados (Skin Armo 1..77, etc.) no visualizador Ctrl+Y!\n\nBom jogo a todos!",
+  "version": "1.0.66",
+  "news": "Bem-vindo ao OrientePT/PK!\n\nAtualizacao v1.0.66:\n- Atualizados os modelos 3D das 25 skins de armadura (Skin Armo 1 a 25) para armaduras reais de nivel alto (DA129 a DA105), removendo a armadura inicial (DA101)!\n\nBom jogo a todos!",
   "server_status": "auto",
   "server_ip": "35.198.47.153",
   "server_port": 3390,
@@ -9,7 +9,7 @@
     {
       "name": "Game.exe",
       "url": "https://raw.githubusercontent.com/Carlos-Rodrigues1994/priston-updates/main/patch_files/Game.exe",
-      "md5": "f628634c4194e9e88e7ed5820b2367d5",
+      "md5": "2786c63149d9763c4afe3c0ac7f9496a",
       "size": 11052032
     },
     {
